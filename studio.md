@@ -1,11 +1,22 @@
 # FrogFlow Studio: вводные
 
-Состояние на 08.11.2026.
+Состояние на 28.11.2026.
 
-- **FrogFlow Studio** — компания Якова (Казахстан). Структура: FrogFlow Studio → ENVERIQ → другие продукты.
-- **ENVERIQ** (бывший FrogFlow) — SaaS для продавцов и экспертов в Telegram, WhatsApp, Instagram: ИИ-консультант, магазины в ботах, comment-to-DM в Instagram, курсы, платные клубы (VIP), оплаты (Kaspi через ApiPay, Robokassa, Prodamus). Клиенты в Казахстане и Кыргызстане. Тарифы Basic 9 900 / Pro 19 900 / Business 39 900 ₸ в месяц.
+- **FrogFlow Studio** — компания Якова (Казахстан). Структура: FrogFlow Studio → продукты, каждый с подписью «A FrogFlow Studio product». Сайт компании: frogflow-studio.tech.
+- **ENVERIQ** (бывший FrogFlow) — SaaS для продавцов и экспертов в Telegram, WhatsApp, Instagram: ИИ-консультант, магазины в ботах, comment-to-DM в Instagram, курсы, платные клубы (VIP), оплаты (Kaspi через ApiPay, Robokassa, Prodamus). Клиенты в Казахстане и Кыргызстане. Тарифы Basic 9 900 / Pro 19 900 / Business 39 900 ₸ в месяц. Работает на frogflow.tech (домен enveriq не куплен).
 - ENVERIQ уже большой, поэтому новые продукты делаем отдельно, а не внутри него (решение Якова, 08.11).
-- Разработка: Яков + ИИ-агенты (Claude Code). Стек ENVERIQ: TypeScript, TanStack Start, Supabase, Vercel, Telegram Bot API, Anthropic.
+- Разработка: Яков + ИИ-агенты (Claude Code, Cursor). Стек ENVERIQ: TypeScript, TanStack Start, Supabase, Vercel, Telegram Bot API, Anthropic.
+
+## Продукты и направления
+
+| Что | Состояние |
+| --- | --- |
+| ENVERIQ v3 | В проде. Сюда только срочные правки. |
+| ENVERIQ v4 | Доводится в ветке `v4` репозитория `frogflow-v3`, ведёт Cursor (решение 27.11). |
+| StaffIQ | Платформа цифровых сотрудников; первый — ИИ-продавец. Идёт проектирование (решение 25.11). |
+| Botaqan | Конструктор Telegram-ботов по описанию. Отложен 09.11. Документы: `claude/bot-builder/`, код: репозиторий `Botaqan`. |
+| CAD Intelligence | Демо «скан → CAD (STEP)» для студии 3D simple. Заморожено, материалы в `archive/2026-11-cad/`. План развития: `claude/research/cad-ai-hybrid-plan-2026-11-16.md`. |
+| GhostOS | Концепция Севера (контроль полномочий ИИ-агентов), `chatgpt-1/ghostos/`. Не утверждена. |
 
 ## Что уже отклонено как новые продукты (не предлагать снова)
 
@@ -14,7 +25,3 @@
 - Услуги и мелкие инструменты (перевод меню на казахский, субтитры, дайджест госзакупок, тестирование ботов): нужны полноценные SaaS.
 - Налоговый помощник ИП (Kaspi Pay уже сдаёт 910), генератор КСП для учителей (государство раздаёт ChatGPT Edu), аналитика звонков (Yandex SpeechSense с казахским), ИИ по налогам и законам (бесплатные гос. и банковские ИИ-боты).
 - ИИ-рекрутер линейного персонала: Яков сам проводит разговоры, решение после них.
-
-## Что сейчас обсуждаем
-
-Конструктор Telegram-ботов по описанию: `claude/bot-builder/`, техника создания ботов без BotFather: `claude/research/telegram-managed-bots.md`.
